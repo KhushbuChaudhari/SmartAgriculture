@@ -1,0 +1,5 @@
+{
+  "n_estimators": 180,
+  "max_depth": 11,
+  "accuracy": 0.9960220786746593
+}
